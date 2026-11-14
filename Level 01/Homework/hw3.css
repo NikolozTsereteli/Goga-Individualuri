@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    height: 300px;
+    width: 300px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    transition: 2s 1s linear;
+}
+
+.child{
+    height: 50px;
+    width: 50px;
+    background-color: green;
+}
+
+.parent:hover{
+    transform: rotate(180deg) scale(3);
+    transform-origin: top right;
+}
+
+

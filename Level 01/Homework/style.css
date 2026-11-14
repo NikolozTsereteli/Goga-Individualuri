@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    height: 600px;
+    width: 700px;
+    border: 3px solid red;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+
+.child{
+    height: 100px;
+    width: 100px;
+    border: 1px solid green;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#first:hover{
+    flex-grow: 1;
+}
+
+#second{
+    align-self: end;
+    flex-basis: 200px;
+}
+
+#third{
+    flex-shrink: 10;
+}

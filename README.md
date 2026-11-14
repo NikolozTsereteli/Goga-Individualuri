@@ -1,2 +1,0 @@
-# Goga-Individualuri
-
