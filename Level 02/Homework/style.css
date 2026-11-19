@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    height: 300px;
+    width: 300px;
+    gap: 30px;
+    position: relative;
+}
+
+#child1{
+    position: absolute;
+    top: 125px;
+    left: 45px;
+    animation-name: loading1;
+    animation-duration: 0.17s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    animation-delay: 0s;
+}
+
+@keyframes loading1 {
+    0%{
+        
+    }
+
+    100%{
+        top: 80px;
+    }
+}
+
+#child2{
+    position: absolute;
+    top: 125px;
+    left: 125px;
+    animation-name: loading2;
+    animation-duration: 0.17s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    animation-delay: 0.12s;
+}
+
+@keyframes loading2 {
+    0%{
+        
+    }
+
+    100%{
+        top: 80px;
+    }
+}
+
+#child3{
+    position: absolute;
+    top: 125px;
+    left: 205px;
+    animation-name: loading3;
+    animation-duration: 0.17s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    animation-delay: 0.24s;
+}
+
+@keyframes loading3 {
+    0%{
+        
+    }
+
+    100%{
+        top: 80px;
+    }
+}
+
+.child{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+}
+
