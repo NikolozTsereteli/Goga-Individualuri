@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: #0e0e0e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+}
+
+.parent{
+    height: 800px;
+    width: 1440px;
+    background-color: hsl(230, 17%, 14%);
+}
+
+.dashboard-container{
+    width: 1110px;
+    margin: 36px auto 73px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.dashboard-title h3{
+    font-size: 28px;
+    font-weight: 700;
+    color: hsl(0, 100%, 100%);
+    margin-bottom: 4px;
+}
+
+.dashboard-title p{
+    font-size: 14px;
+    font-weight: bold;
+    color: hsl(230, 22%, 74%);
+}
+
+.dark-mode{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dark-mode p{
+    color: hsl(230, 22%, 74%);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.dark-mode button{
+    width: 45px;
+    height: 24px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(to right, hsl(210, 78%, 56%), hsl(146, 68%, 55%));
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 4px;
+}
+
+.dark-mode button span{
+    display: block;
+    width: 16px;
+    height: 16px;
+    background-color: hsl(230, 17%, 14%);
+    border-radius: 50%;
+}
+
+.social-cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.social-card{
+    background-color: hsl(228, 28%, 20%);
+    height: 216px;
+    padding: 30px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-top: 4px solid transparent;
+}
+
+.social-info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+
+.social-info img{
+    width: 20px;
+}
+
+.social-info p{
+    font-size: 12px;
+    font-weight: bold;
+    color: hsl(230, 22%, 74%);
+}
+
+.social-card h2{
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    color: hsl(0, 100%, 100%);
+}
+
+.social-card .followers-label{
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: hsl(228, 34%, 66%);
+}
+
+.daily-change{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.daily-change img{
+    width: 8px;
+}
+
+.daily-change p{
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.social-card p{
+    font-size: 14px;
+    color: hsl(230, 22%, 74%);
+}
+
+.social-card .positive p{
+    color: hsl(163, 72%, 41%);
+}
+
+.social-card .negative p{
+    color: hsl(356, 69%, 56%);
+}
+
+.overview-title{
+    margin-bottom: 24px;
+}
+
+.overview-cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.overview-today{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-bottom: 24px;
+}
+
+.overview-today h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+}
+
+.overview-card{
+    background-color: hsl(228, 28%, 20%);
+    padding: 25px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.overview-card-top,
+.overview-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.overview-card-top p{
+    font-size: 14px;
+    font-weight: 700;
+    color: hsl(228, 34%, 66%);
+}
+
+.overview-card-top img{
+    width: 20px;
+}
+
+.overview-card-bottom h3{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: hsl(0, 100%, 100%);
+}
+
+.overview-card-bottom img{
+    width: 8px;
+    margin-left: auto;
+    margin-right: 5px;
+}
+
+.overview-card-bottom p{
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+#card1{
+    border-top-color: hsl(208, 92%, 53%);
+}
+
+#card2{
+    border-top-color: hsl(203, 89%, 53%);
+}
+
+#card3{
+    border-top-color: hsl(329, 70%, 58%);
+}
+
+#card4{
+    border-top-color: hsl(348, 97%, 39%);
+}
+
+.positive{
+    color: hsl(163, 72%, 41%);
+}
+
+.negative{
+    color: hsl(356, 69%, 56%);
+}

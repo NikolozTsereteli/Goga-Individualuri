@@ -24,7 +24,7 @@ body{
     left: 45px;
     animation-name: loading1;
     animation-duration: 0.17s;
-    animation-iteration-count: 2;
+    animation-iteration-count: infinite;
     animation-timing-function: linear;
     animation-direction: alternate;
     animation-delay: 0s;
@@ -46,7 +46,7 @@ body{
     left: 125px;
     animation-name: loading2;
     animation-duration: 0.17s;
-    animation-iteration-count: 2;
+    animation-iteration-count: infinite;
     animation-timing-function: linear;
     animation-direction: alternate;
     animation-delay: 0.12s;
@@ -68,7 +68,7 @@ body{
     left: 205px;
     animation-name: loading3;
     animation-duration: 0.17s;
-    animation-iteration-count: 2;
+    animation-iteration-count: infinite;
     animation-timing-function: linear;
     animation-direction: alternate;
     animation-delay: 0.24s;
