@@ -9,22 +9,22 @@
 // // 4. თუ ქულა 70 ან მეტია, შეფასება არის "Passed".
 // // 5. სხვა შემთხვევაში შეფასება არის "Failed".
 
-// function checkStudent(name, score, attendance) {
-//     if (score < 0 || score > 100) {
-//         return "Invalid score!"
-//     } else if (attendance < 70) {
-//         return "Student couldn't pass the exam."
-//     } else if (score >= 90 && attendance >= 90) {
-//         return 'Excellent.'
-//     } else if (score >= 70) {
-//         return 'Passed.'
-//     } else {
-//         return 'Failed'
-//     }
+function checkStudent(name, score, attendance) {
+    if (score < 0 || score > 100) {
+        return "Invalid score!"
+    } else if (attendance < 70) {
+        return "Student couldn't pass the exam."
+    } else if (score >= 90 && attendance >= 90) {
+        return 'Excellent.'
+    } else if (score >= 70) {
+        return 'Passed.'
+    } else {
+        return 'Failed'
+    }
 
-// }
+}
 
-// console.log(checkStudent('Nika', 90, 90))
+console.log(checkStudent('Nika', 90, 90))
 
 
 
@@ -53,34 +53,34 @@
 // // 5. სხვა შემთხვევებში ფასდაკლება არ აქვს.
 
 
-// function buyTicket (age, movieType, isStudent) {
-//     if (age < 0) {
-//         return 'Invalid age!'
-//     } else if (age < 12) {
-//         return "You can't buy the ticket"
-//     }
-//     let price
+function buyTicket (age, movieType, isStudent) {
+    if (age < 0) {
+        return 'Invalid age!'
+    } else if (age < 12) {
+        return "You can't buy the ticket"
+    }
+    let price
 
-//     if (movieType === 'regular') {
-//         price = 15
-//     } else if (movieType === 'premium') {
-//         price = 25
-//     } else {
-//         return 'Invalid movie type!'
-//     }
+    if (movieType === 'regular') {
+        price = 15
+    } else if (movieType === 'premium') {
+        price = 25
+    } else {
+        return 'Invalid movie type!'
+    }
 
-//     if (isStudent && movieType === 'regular') {
-//         price -= 5
-//     } 
+    if (isStudent && movieType === 'regular') {
+        price -= 5
+    } 
 
-//     if (age >= 60) {
-//         price *= 0.8
-//     } 
+    if (age >= 60) {
+        price *= 0.8
+    } 
 
-//     return price
-// }
+    return price
+}
 
-// console.log(buyTicket(20, 'premium', true))
+console.log(buyTicket(20, 'premium', true))
 
 
 
@@ -116,36 +116,36 @@
 
 // // ფუნქციამ უნდა დააბრუნოს პროდუქტის სახელი, საწყისი ფასი, ფასდაკლება და საბოლოო ფასი.
 
-// function calculateDiscount(productName, price, quantity, isMember) {
-//     if (price < 0 || quantity < 0) {
-//         return "Invalid order!"
-//     }
+function calculateDiscount(productName, price, quantity, isMember) {
+    if (price < 0 || quantity < 0) {
+        return "Invalid order!"
+    }
 
-//     let fullPrice = price * quantity
-//     let discount = 0
+    let fullPrice = price * quantity
+    let discount = 0
 
-//     let membership = isMember ? 'Member' : 'Non-member'
+    let membership = isMember ? 'Member' : 'Non-member'
 
-//     if (fullPrice > 500 && isMember) {
-//         discount = fullPrice * 0.2
-//     } else if (fullPrice > 500 && !isMember) {
-//         discount = fullPrice * 0.1
-//     } else if (fullPrice > 200 && isMember) {
-//         discount = fullPrice * 0.05
-//     } 
+    if (fullPrice > 500 && isMember) {
+        discount = fullPrice * 0.2
+    } else if (fullPrice > 500 && !isMember) {
+        discount = fullPrice * 0.1
+    } else if (fullPrice > 200 && isMember) {
+        discount = fullPrice * 0.05
+    } 
 
-//     let finalPrice = fullPrice - discount
+    let finalPrice = fullPrice - discount
 
-//     return `
-//     productName: ${productName}
-//     originalPrice: ${fullPrice}
-//     membership: ${membership}
-//     discount: ${discount}
-//     finalPrice: ${finalPrice}
-//     `
-// }
+    return `
+    productName: ${productName}
+    originalPrice: ${fullPrice}
+    membership: ${membership}
+    discount: ${discount}
+    finalPrice: ${finalPrice}
+    `
+}
 
-// console.log(calculateDiscount('Guitar', 700, 2, true))
+console.log(calculateDiscount('Guitar', 700, 2, true))
 
 
 
@@ -184,30 +184,30 @@
 // // გამოიყენე ternary operator, რათა განსაზღვრო მოთამაშის სტატუსი.
 
 
-// function registerPlayer(name, age, experience, hasMedicalCertificate) {
-//     if (age < 0 || experience < 0) {
-//         return 'Invalid information!'
-//     }
+function registerPlayer(name, age, experience, hasMedicalCertificate) {
+    if (age < 0 || experience < 0) {
+        return 'Invalid information!'
+    }
 
-//     let canRegister
+    let canRegister
 
-//     if (age >= 18 && hasMedicalCertificate) {
-//         canRegister = true
-//     } else if (age < 18 && experience >= 2 && hasMedicalCertificate) {
-//         canRegister = true
-//     } 
+    if (age >= 18 && hasMedicalCertificate) {
+        canRegister = true
+    } else if (age < 18 && experience >= 2 && hasMedicalCertificate) {
+        canRegister = true
+    } 
 
-//     let status = experience > 5 ? 'Professional' : 'Beginner'
+    let status = experience > 5 ? 'Professional' : 'Beginner'
 
-//     return `
-//     Player: ${name}
-//     Registration: Successful
-//     Status: ${status}
-//     `
-// }
+    return `
+    Player: ${name}
+    Registration: Successful
+    Status: ${status}
+    `
+}
 
 
-// console.log(registerPlayer("Goga", 21, 7, true))
+console.log(registerPlayer("Goga", 21, 7, true))
 
 
 
@@ -238,43 +238,43 @@
 // // 7. თუ ბალანსი საკომისიოსა და გამოსატანი თანხის ჯამზე ნაკლებია, დააბრუნოს "Insufficient balance for commission!".
 // // 8. წარმატებული ტრანზაქციის შემთხვევაში გამოაკლოს ბალანსს გამოსატანი თანხა და საკომისიო.
 
-// function bankTransaction(owner, balance, amount, isBlocked) {
-//     if (amount < 0 || balance < 0) {
-//         return 'Invalid amount!'
-//     } else if (isBlocked) {
-//         return 'Account is blocked!'
-//     } else if (amount === 0) {
-//         return 'Enter a valid amount!'
-//     } else if (amount > balance) {
-//         return 'Not enough balance!'
-//     }
+function bankTransaction(owner, balance, amount, isBlocked) {
+    if (amount < 0 || balance < 0) {
+        return 'Invalid amount!'
+    } else if (isBlocked) {
+        return 'Account is blocked!'
+    } else if (amount === 0) {
+        return 'Enter a valid amount!'
+    } else if (amount > balance) {
+        return 'Not enough balance!'
+    }
 
 
-//     let commission
+    let commission
 
-//     if (amount > 1000) {
-//         commission = 20
-//     } else {
-//         commission = 5
-//     }
+    if (amount > 1000) {
+        commission = 20
+    } else {
+        commission = 5
+    }
 
 
-//     if (balance < amount + commission) {
-//         return 'Insufficient balance for comission'
-//     }
+    if (balance < amount + commission) {
+        return 'Insufficient balance for comission'
+    }
 
-//     balance -= amount + commission
+    balance -= amount + commission
 
-//     return `
-//     Account owner: ${owner}
-//     Transaction: Successful!
-//     Withdrawn: ${amount} GEL
-//     Comission: ${commission} GEL
-//     Remaining Balance: ${balance} GEL
-//     `
-// }
+    return `
+    Account owner: ${owner}
+    Transaction: Successful!
+    Withdrawn: ${amount} GEL
+    Comission: ${commission} GEL
+    Remaining Balance: ${balance} GEL
+    `
+}
 
-// console.log(bankTransaction("Gabrieli", 5000, 1200, false))
+console.log(bankTransaction("Gabrieli", 5000, 1200, false))
 
 
 
@@ -319,38 +319,38 @@
 // //   - საბოლოო გადასახდელი თანხა.
 
 
-// function bookFlight(passengerName, age, ticketPrice, isStudent, hasLuggage) {
-//     if (age < 0 || ticketPrice < 0 || age > 120) {
-//         return 'Invalid passenger information!'
-//     } 
-//     let discount = 0
+function bookFlight(passengerName, age, ticketPrice, isStudent, hasLuggage) {
+    if (age < 0 || ticketPrice < 0 || age > 120) {
+        return 'Invalid passenger information!'
+    } 
+    let discount = 0
 
-//     if (age < 5) {
-//         discount = ticketPrice * 0.5
-//     } else if (isStudent && (age >= 18 && age <= 25)) {
-//         discount = ticketPrice * 0.2
-//     } else if (age >= 60) {
-//         discount = ticketPrice * 0.15
-//     }
+    if (age < 5) {
+        discount = ticketPrice * 0.5
+    } else if (isStudent && (age >= 18 && age <= 25)) {
+        discount = ticketPrice * 0.2
+    } else if (age >= 60) {
+        discount = ticketPrice * 0.15
+    }
 
-//     let luggageFee = hasLuggage ? 40 : 0
+    let luggageFee = hasLuggage ? 40 : 0
 
-//     let serviceFee = (ticketPrice > 300 && !isStudent) ? 10 : 0
+    let serviceFee = (ticketPrice > 300 && !isStudent) ? 10 : 0
 
-//     let finalPrice = ticketPrice - discount + luggageFee + serviceFee
+    let finalPrice = ticketPrice - discount + luggageFee + serviceFee
 
-//     return `
-//     Passenger: ${passengerName}
-//     Original Ticket Price: ${ticketPrice} GEL
-//     Discount: ${discount} GEL
-//     Luggage Fee: ${luggageFee} GEL
-//     Service Fee: ${serviceFee} GEL
-//     Final Price: ${finalPrice} GEL
-//     `
-// }
+    return `
+    Passenger: ${passengerName}
+    Original Ticket Price: ${ticketPrice} GEL
+    Discount: ${discount} GEL
+    Luggage Fee: ${luggageFee} GEL
+    Service Fee: ${serviceFee} GEL
+    Final Price: ${finalPrice} GEL
+    `
+}
 
 
-// console.log(bookFlight('Nika', 22, 600, true, true))
+console.log(bookFlight('Nika', 22, 600, true, true))
 
 
 
