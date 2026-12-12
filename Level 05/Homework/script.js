@@ -57,7 +57,7 @@ numbers.shift()
 
 // 6)
 
-newArray = numbers.slice(0, 4)
+let newArray = numbers.slice(0, 4)
 
 // 7)
 
@@ -204,7 +204,7 @@ console.log(lengthOfMovie("The Matrix"))
 
 // 10)
 
-newString = movies.join(" ")
+let newString = movies.join(" ")
 
 console.log(newString)
 
@@ -471,7 +471,7 @@ console.log(checkNumber(99))
 
 // 10)
 
-newString2 = scores.join("")
+let newString2 = scores.join("")
 
 console.log(newString2)
 
@@ -609,7 +609,7 @@ console.log(countSymbols("თბილისო"))
 // 12)
 
 const checking = (song1, song3) => {
-    return playlist.includes(song1) && playlist.includes(song2)
+    return playlist.includes(song1) && playlist.includes(song3)
 }
 
 console.log(checking("თბილისო, მრავალჟამიერ"))
